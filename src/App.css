@@ -1,0 +1,11 @@
+
+.list-group-item {
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  white-space: normal;
+}
+
+
+body {
+  overflow-x: hidden;
+}
